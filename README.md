@@ -4,6 +4,8 @@ Use Chrome or Brave from Codex CLI with your existing website sign-ins when Code
 
 **Requires** OpenAI’s Chrome plugin for ChatGPT and Codex, the [ChatGPT browser extension](https://learn.chatgpt.com/docs/chrome-extension#set-up-your-browser) installed in Chrome or Brave, and Codex’s `node_repl` JavaScript tool. The skill uses `node_repl` to start the browser client bundled with the plugin.
 
+The skill uses OpenAI’s bundled Chrome client directly, including its built-in API reference. Features depend on what the connected browser and tab expose.
+
 ## Install
 
 ```sh
