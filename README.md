@@ -4,10 +4,8 @@ Use your existing Chrome or Brave profile from Codex CLI when browser discovery 
 
 ## Install
 
-Replace `OWNER` with the GitHub account hosting this repository.
-
 ```sh
-codex plugin marketplace add OWNER/codex-browser-workaround &&
+codex plugin marketplace add smith558/codex-browser-workaround &&
   codex plugin add browser-cli-workaround@browser-workarounds
 ```
 
