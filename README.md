@@ -1,4 +1,4 @@
-# Codex CLI browser workaround for Chrome and Brave
+# Codex CLI browser workaround
 
 Use your existing Chrome or Brave profile from Codex CLI when browser discovery reports `The browser access host is unavailable` ([Codex issue #57641](https://github.com/openai/codex/issues/57641)). The skill requires the ChatGPT browser extension, the bundled Chrome client, and the `node_repl` tool.
 
@@ -9,9 +9,15 @@ codex plugin marketplace add smith558/codex-browser-workaround &&
   codex plugin add browser-cli-workaround@browser-workarounds
 ```
 
-In Codex, run `$browser-cli-workaround` with your browser task. Codex can also select the skill when the request matches its description.
+## Try it
 
-The workaround was verified with Chrome on Linux and Codex CLI 0.174.0.
+Paste this into a new Codex session.
+
+```text
+$browser-cli-workaround Open https://www.selenium.dev/selenium/web/web-form.html in Chrome, enter sample text, and submit the form.
+```
+
+On Linux with Chrome and Codex CLI 0.174.0, the form displayed **“Form submitted”** and **“Received!”**.
 
 For other reports of the same error, see [Chrome on Linux in Codex CLI and TUI (#62786)](https://github.com/openai/codex/issues/62786) and [Chrome on Windows in Codex CLI (#59300)](https://github.com/openai/codex/issues/59300).
 
