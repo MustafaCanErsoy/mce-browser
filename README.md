@@ -1,6 +1,6 @@
 # Codex CLI browser workaround
 
-Use your existing Chrome or Brave profile from Codex CLI when browser discovery reports `The browser access host is unavailable` ([Codex issue #57641](https://github.com/openai/codex/issues/57641)). The skill requires the ChatGPT browser extension, the bundled Chrome client, and the `node_repl` tool.
+Let Codex CLI use the Chrome or Brave browser you’re already signed into when it reports `The browser access host is unavailable` ([Codex issue #57641](https://github.com/openai/codex/issues/57641)). The skill requires the ChatGPT browser extension, the bundled Chrome client, and the `node_repl` tool.
 
 ## Install
 
