@@ -1,0 +1,6 @@
+{
+  "name": "browser-cli-workaround",
+  "version": "0.1.0",
+  "description": "Use the installed Chrome extension from Codex CLI when browser discovery fails.",
+  "skills": "./skills/"
+}

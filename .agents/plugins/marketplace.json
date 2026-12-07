@@ -1,0 +1,17 @@
+{
+  "name": "browser-workarounds",
+  "plugins": [
+    {
+      "name": "browser-cli-workaround",
+      "source": {
+        "source": "local",
+        "path": "./plugins/browser-cli-workaround"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
