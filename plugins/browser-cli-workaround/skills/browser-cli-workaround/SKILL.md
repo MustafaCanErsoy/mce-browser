@@ -1,6 +1,6 @@
 ---
 name: browser-cli-workaround
-description: Use from Codex CLI when the user asks to control their existing Chrome or Brave profile and browser discovery fails with "The browser access host is unavailable."
+description: Use in Codex CLI when Chrome or Brave browser discovery fails with "The browser access host is unavailable" or when the user asks for the bundled Chrome client workaround.
 ---
 
 # Browser CLI workaround

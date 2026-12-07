@@ -1,6 +1,6 @@
 {
   "name": "browser-cli-workaround",
   "version": "0.1.0",
-  "description": "Use the installed Chrome extension from Codex CLI when browser discovery fails.",
+  "description": "Codex CLI workaround for “The browser access host is unavailable.” Use your existing Chrome or Brave profile through the bundled Chrome client.",
   "skills": "./skills/"
 }
