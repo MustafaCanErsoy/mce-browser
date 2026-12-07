@@ -23,6 +23,8 @@ Enter sample text and submit the form.
 
 On Linux with Chrome and Codex CLI 0.174.0, the form displayed **“Form submitted”** and **“Received!”**.
 
+Codex can also select the skill automatically when your request matches its description.
+
 For other reports of the same error, see [Chrome on Linux in Codex CLI and TUI (#62786)](https://github.com/openai/codex/issues/62786) and [Chrome on Windows in Codex CLI (#59300)](https://github.com/openai/codex/issues/59300).
 
 Please star this repository to help maintain the workaround.

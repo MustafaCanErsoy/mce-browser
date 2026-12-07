@@ -1,6 +1,6 @@
 {
   "name": "browser-cli-workaround",
-  "version": "0.1.0",
-  "description": "Codex CLI workaround for “The browser access host is unavailable.” Use your existing Chrome or Brave profile through the bundled Chrome client.",
+  "version": "0.1.1",
+  "description": "Codex CLI workaround for “The browser access host is unavailable.” Use Chrome or Brave with your existing website sign-ins through OpenAI’s Chrome plugin.",
   "skills": "./skills/"
 }
