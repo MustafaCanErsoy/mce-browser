@@ -13,6 +13,8 @@ codex plugin marketplace add smith558/codex-browser-workaround &&
   codex plugin add browser-cli-workaround@browser-workarounds
 ```
 
+https://github.com/user-attachments/assets/9c149b96-c3e6-43d7-9f31-ed09792943c4
+
 ## Try it
 
 Paste this prompt into a new Codex CLI session.
