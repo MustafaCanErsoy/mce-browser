@@ -1,11 +1,11 @@
 {
-  "name": "browser-workarounds",
+  "name": "mce-browser",
   "plugins": [
     {
-      "name": "browser-cli-workaround",
+      "name": "mce-browser",
       "source": {
         "source": "local",
-        "path": "./plugins/browser-cli-workaround"
+        "path": "./plugins/mce-browser"
       },
       "policy": {
         "installation": "AVAILABLE",
